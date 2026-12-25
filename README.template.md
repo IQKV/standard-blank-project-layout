@@ -72,8 +72,8 @@ console.log(result);
 
 ### Common Use Cases
 
-| Scenario         | Command/Code        | When to Use                   |
-| ---------------- | ------------------- | ----------------------------- |
+| Scenario      | Command/Code        | When to Use                   |
+| ------------- | ------------------- | ----------------------------- |
 | Basic usage   | `pnpm run basic`    | Getting started, simple tasks |
 | Advanced mode | `pnpm run advanced` | Complex workflows, production |
 | Testing       | `pnpm test`         | Validation, CI/CD             |
