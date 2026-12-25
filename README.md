@@ -53,7 +53,7 @@ This project is licensed under the Apache License. See the [LICENSE](LICENSE) fi
 ### 📦 Package Management
 
 - **pnpm** - Package manager for Node.js
-- **Node.js** - Version 22.13.0+ required
+- **Node.js** - Version 24+ required
 
 ### 🛠️ Development Tools
 
